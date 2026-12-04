@@ -1,0 +1,18 @@
+{
+  "name": "explainer-video",
+  "displayName": "Explainer Video by SpeedPainter",
+  "version": "0.5.5",
+  "description": "Turn text, web pages, and documents into narrated hand-drawn explainer videos.",
+  "author": {
+    "name": "SpeedPainter",
+    "url": "https://speedpainter.org"
+  },
+  "homepage": "https://speedpainter.org",
+  "repository": "https://github.com/SpeedPainterOrg/explainer-video",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Create a 60-second hand-drawn explainer video about how HTTPS works",
+    "Turn this document into a 90-second narrated whiteboard video with burned subtitles",
+    "Check my SpeedPainter explainer video render status"
+  ]
+}

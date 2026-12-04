@@ -23,12 +23,26 @@
 
 ## Install
 
+### Claude Code & Codex
+
 ```bash
 npx --yes github:SpeedPainterOrg/explainer-video
 ```
 
 The installer detects Codex and Claude Code automatically. Start a new agent
 session after installing and complete Google sign-in if prompted.
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/SpeedPainterOrg/explainer-video
+```
+
+### Google Antigravity
+
+```bash
+agy plugin install https://github.com/SpeedPainterOrg/explainer-video
+```
 
 ## Make a video
 
