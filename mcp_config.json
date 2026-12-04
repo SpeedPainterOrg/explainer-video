@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "explainer-video": {
+      "serverUrl": "https://api.speedpainter.org/mcp"
+    }
+  }
+}

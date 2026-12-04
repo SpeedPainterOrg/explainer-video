@@ -1,0 +1,12 @@
+{
+  "name": "explainer-video",
+  "version": "0.5.5",
+  "description": "Turn text, web pages, and documents into narrated hand-drawn explainer videos via SpeedPainter remote MCP.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "explainer-video": {
+      "httpUrl": "https://api.speedpainter.org/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
